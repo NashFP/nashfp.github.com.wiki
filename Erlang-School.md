@@ -10,10 +10,7 @@ _Use discount code "DSUG"_
 Debugging Erlang
 
 **Month Assignments:**
-* Install Erlang 
- * On [Windows](http://www.erlang.org/download.html)
- * On [Ubuntu](https://gist.github.com/bryanhunter/5487621)
- * On [Mac](https://github.com/patrickgombert/erlang-koans#osx)
+* Install Erlang ([Windows](http://www.erlang.org/download.html), [Ubuntu](https://gist.github.com/bryanhunter/5487621), [Mac](https://github.com/patrickgombert/erlang-koans#osx))
 * Read chapters 1,2,3 of Erlang Programming
 * Watch [Debugging Erlang](https://vimeo.com/32724400) screencast
 * Begin the [Erlang Koans](https://github.com/patrickgombert/erlang-koans) and complete the following:
