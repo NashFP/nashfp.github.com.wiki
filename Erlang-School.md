@@ -10,7 +10,9 @@ _Use discount code "DSUG"_
 Assignments
 * Install Erlang (Windows) (Ubuntu)
 * Read chapter's 1,2,3 of Erlang Programming
+* Watch "[Debugging Erlang]"(https://vimeo.com/32724400) screencast
 * Begin the [Erlang Koans](https://github.com/patrickgombert/erlang-koans)
+
 
 ## July 23, 2013 Meeting
 Month assignments
@@ -31,4 +33,3 @@ Month assignments
 * Image file to color histogram
 * LuhnyBin
 * Distributed Banking ATM
-
