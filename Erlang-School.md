@@ -6,8 +6,10 @@
 _Use discount code "DSUG"_
  
 ## June 25, 2013 Meeting
-Lab: Debugging
-Assignments
+**Lab:**
+Debugging Erlang
+
+**Assignments:**
 * Install Erlang (Windows) (Ubuntu)
 * Read chapter's 1,2,3 of Erlang Programming
 * Watch [Debugging Erlang](https://vimeo.com/32724400) screencast
