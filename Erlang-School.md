@@ -6,7 +6,7 @@
 _Use discount code "DSUG"_
  
 ## June 25, 2013 Meeting
-
+Lab: Debugging
 Assignments
 * Install Erlang (Windows) (Ubuntu)
 * Read chapter's 1,2,3 of Erlang Programming
@@ -20,9 +20,8 @@ Assignments
  * about_guard_clauses.erl
 
 
-
-
 ## July 23, 2013 Meeting
+Lab: EUnit
 Month assignments
 * Read chapter's 4,5,6 of Erlang Programming
 * [Erlang Koans](https://github.com/patrickgombert/erlang-koans) complete the following:
