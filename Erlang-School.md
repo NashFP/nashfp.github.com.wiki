@@ -10,7 +10,7 @@ _Use discount code "DSUG"_
 Assignments
 * Install Erlang (Windows) (Ubuntu)
 * Read chapter's 1,2,3 of Erlang Programming
-* Watch "[Debugging Erlang]"(https://vimeo.com/32724400) screencast
+* Watch [Debugging Erlang](https://vimeo.com/32724400) screencast
 * Begin the [Erlang Koans](https://github.com/patrickgombert/erlang-koans) and complete the following:
  * about_atoms.erl
  * about_boolean_expressions.erl
