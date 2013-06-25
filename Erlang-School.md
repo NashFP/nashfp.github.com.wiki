@@ -23,14 +23,19 @@ Debugging Erlang
 
 
 ## July 23, 2013 Meeting
-Lab: EUnit
-Month assignments
+**Lab:**
+EUnit
+
+**Month assignments:**
 * Read chapter's 4,5,6 of Erlang Programming
 * [Erlang Koans](https://github.com/patrickgombert/erlang-koans) complete the following:
  * about_processes.erl
  
 ## August 27, 2013 Meeting
-Month assignments
+**Lab:**
+To be decided
+
+**Month assignments:**
 * Read chapter's 7, 8, 9 of Erlang Programming 
 * [Erlang Koans](https://github.com/patrickgombert/erlang-koans) complete the following:
  * about_dicts.erl
@@ -40,7 +45,10 @@ Month assignments
 
  
 ## September 24, 2013 Meeting
-Month assignments
+**Lab:**
+To be decided
+
+**Month assignments:**
 * Read chapter's 10, 11, 12 of Erlang Programming 
 
 
