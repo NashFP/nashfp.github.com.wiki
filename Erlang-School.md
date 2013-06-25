@@ -14,7 +14,7 @@ Debugging Erlang
  * On [Windows](http://www.erlang.org/download.html)
  * On [Ubuntu](https://gist.github.com/bryanhunter/5487621)
  * On [Mac](https://github.com/patrickgombert/erlang-koans#osx)
-* Read chapter's 1,2,3 of Erlang Programming
+* Read chapters 1,2,3 of Erlang Programming
 * Watch [Debugging Erlang](https://vimeo.com/32724400) screencast
 * Begin the [Erlang Koans](https://github.com/patrickgombert/erlang-koans) and complete the following:
  * about_atoms.erl
@@ -30,7 +30,7 @@ Debugging Erlang
 EUnit
 
 **Month assignments:**
-* Read chapter's 4,5,6 of Erlang Programming
+* Read chapters 4,5,6 of Erlang Programming
 * [Erlang Koans](https://github.com/patrickgombert/erlang-koans) complete the following:
  * about_processes.erl
  
@@ -39,7 +39,7 @@ EUnit
 To be decided
 
 **Month assignments:**
-* Read chapter's 7, 8, 9 of Erlang Programming 
+* Read chapters 7, 8, 9 of Erlang Programming 
 * [Erlang Koans](https://github.com/patrickgombert/erlang-koans) complete the following:
  * about_dicts.erl
  * about_higher_order_functions.erl
@@ -52,7 +52,7 @@ To be decided
 To be decided
 
 **Month assignments:**
-* Read chapter's 10, 11, 12 of Erlang Programming 
+* Read chapters 10, 11, 12 of Erlang Programming 
 
 
 ##Show-and-Tell Challenges##
