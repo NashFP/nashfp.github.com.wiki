@@ -11,17 +11,32 @@ Assignments
 * Install Erlang (Windows) (Ubuntu)
 * Read chapter's 1,2,3 of Erlang Programming
 * Watch "[Debugging Erlang]"(https://vimeo.com/32724400) screencast
-* Begin the [Erlang Koans](https://github.com/patrickgombert/erlang-koans)
+* Begin the [Erlang Koans](https://github.com/patrickgombert/erlang-koans) and complete the following:
+ * about_atoms.erl
+ * about_boolean_expressions.erl
+ * about_strings.erl
+ * about_lists.erl
+ * about_pattern_matching.erl
+ * about_guard_clauses.erl
+
+
 
 
 ## July 23, 2013 Meeting
 Month assignments
 * Read chapter's 4,5,6 of Erlang Programming
-* Complete the [Erlang Koans](https://github.com/patrickgombert/erlang-koans)
+* [Erlang Koans](https://github.com/patrickgombert/erlang-koans) complete the following:
+ * about_processes.erl
  
 ## August 27, 2013 Meeting
 Month assignments
 * Read chapter's 7, 8, 9 of Erlang Programming 
+* [Erlang Koans](https://github.com/patrickgombert/erlang-koans) complete the following:
+ * about_dicts.erl
+ * about_higher_order_functions.erl
+ * about_list_comprehensions.erl
+ * about_binaries.erl
+
  
 ## September 24, 2013 Meeting
 Month assignments
