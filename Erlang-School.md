@@ -1,6 +1,6 @@
-# Syllabus
+## Syllabus
  
-### Text book: 
+**Text book: **
 [Erlang Programming](http://shop.oreilly.com/product/9780596518189.do) by Francesco Cesarini (O'Reilly) 
 
 _Use discount code "DSUG"_
@@ -27,6 +27,7 @@ Month assignments
 
 
 ##Show-and-Tell Challenges##
-# Colot 
+# FizzBuzz
+# Image file to color histogram
 # LuhnyBin
 # Distributed Banking ATM
