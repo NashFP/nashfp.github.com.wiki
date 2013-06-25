@@ -9,7 +9,7 @@ _Use discount code "DSUG"_
 **Lab:**
 Debugging Erlang
 
-**Assignments:**
+**Month Assignments:**
 * Install Erlang 
  * On [Windows](http://www.erlang.org/download.html)
  * On [Ubuntu](https://gist.github.com/bryanhunter/5487621)
