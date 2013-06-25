@@ -1,6 +1,6 @@
 ## Syllabus
  
-**Text book: **
+**Text book:**
 [Erlang Programming](http://shop.oreilly.com/product/9780596518189.do) by Francesco Cesarini (O'Reilly) 
 
 _Use discount code "DSUG"_
