@@ -27,7 +27,8 @@ Month assignments
 
 
 ##Show-and-Tell Challenges##
-# FizzBuzz
-# Image file to color histogram
-# LuhnyBin
-# Distributed Banking ATM
+* FizzBuzz
+* Image file to color histogram
+* LuhnyBin
+* Distributed Banking ATM
+
