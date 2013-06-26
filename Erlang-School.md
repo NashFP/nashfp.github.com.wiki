@@ -3,6 +3,10 @@
 **Text book:**
 [Erlang Programming](http://shop.oreilly.com/product/9780596518189.do) by Francesco Cesarini (O'Reilly Press) _Use discount code "DSUG"_
  
+**Being social**
+* Each month please [Tweet to @NashFP](http://twitter.com/nashfp) when you complete your reading and assignments.
+* If you hit snags, have questions, or have suggestions please [send a message to the Google group](https://groups.google.com/forum/?fromgroups#!topic/nashfp/7aG4gT7ztyI).
+
 ## June 25, 2013 Meeting
 **Lab:**
 Debugging Erlang
