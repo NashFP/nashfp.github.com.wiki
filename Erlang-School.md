@@ -26,10 +26,16 @@ Debugging Erlang
  * about_pattern_matching.erl
  * about_guard_clauses.erl
 
-**Useful links and Extra credit**
+**Useful links**
 * [Erlang Docs](http://www.erlang.org/erldoc)
+* [Erlang Central](http://erlangcentral.org/): The homepage for the Erlang community
 * [Learn You Some Erlang](http://learnyousomeerlang.com/): A free online Erlang book
-* [Into to Erlang Talk](http://www.infoq.com/presentations/Erlang-for-C-Sharp-Developers): Bryan Hunter recorded at Codemash 2012
+* [Erlang Folks](https://twitter.com/bryan_hunter/erlang) on Twitter
+* [NashFP Folks](https://twitter.com/NashFP/nashfp-folks) on Twitter
+
+**Extra credit**
+* [Joe Armstrong on Software Engineering Radio](http://www.se-radio.net/2008/03/episode-89-joe-armstrong-on-erlang/)
+* [Into to Erlang Talk on InfoQ](http://www.infoq.com/presentations/Erlang-for-C-Sharp-Developers): Bryan Hunter recorded at Codemash 2012
 
 ## July 23, 2013 Meeting
 **Lab:**
