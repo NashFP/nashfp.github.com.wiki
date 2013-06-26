@@ -10,6 +10,9 @@ Debugging Erlang
 **Month Assignments:**
 * Install Erlang ([Windows](http://www.erlang.org/download.html), [Ubuntu](https://gist.github.com/bryanhunter/5487621), [Mac](https://github.com/patrickgombert/erlang-koans#osx))
 * Read chapters 1,2,3 of Erlang Programming
+ * Chapter 1 Introduction (why, history, characteristics, cases,...)
+ * Chapter 2 Basic Erlang (data types, pattern matching, functions, modules)
+ * Chapter 3 Sequential Erlang (conditional logic, guards, BIFs, errors, debugging)
 * Watch [Debugging Erlang](https://vimeo.com/32724400) screencast
 * Begin the [Erlang Koans](https://github.com/patrickgombert/erlang-koans) and complete the following:
  * about_atoms.erl
