@@ -33,9 +33,9 @@ EUnit
 
 **Month assignments:**
 * Read chapters 4,5,6 of Erlang Programming
- * Chapter 4 Concurrent Programming (Processes, Message Passing, Registered Processes, Benchmarking, Process Skeletons, Tail Recursion, Concurrency-Oriented Programming, ...)
- * Chapter 5 Process Design Patterns (Client/Server, Finite State Machines, Event Managers and Handlers)
- * Chapter 6 Process Error Handling (Process Links and Exit Signals, Robust Systems)
+ * Chapter 4 Concurrent Programming (processes, message passing, registered processes, benchmarking, tail recursion, concurrency-oriented programming)
+ * Chapter 5 Process Design Patterns (client/server, finite state machines, event managers and handlers)
+ * Chapter 6 Process Error Handling (process links, exit signals, robust systems)
 Exercises
 * [Erlang Koans](https://github.com/patrickgombert/erlang-koans) complete the following:
  * about_processes.erl
@@ -45,7 +45,11 @@ Exercises
 To be decided
 
 **Month assignments:**
-* Read chapters 7, 8, 9 of Erlang Programming 
+* Read chapters 7, 8, 9 of Erlang Programming
+ * Chapter 7 Records and Macros
+ * Chapter 8 Software Upgrade (hot-code-loading, the ".erlang" file)
+* Chapter 9 More Data Types and High-Level Constructs (Functional Programming for Real, funs, list comprehensions, binaries, serialization)
+
 * [Erlang Koans](https://github.com/patrickgombert/erlang-koans) complete the following:
  * about_dicts.erl
  * about_higher_order_functions.erl
@@ -59,6 +63,11 @@ To be decided
 
 **Month assignments:**
 * Read chapters 10, 11, 12 of Erlang Programming 
+ * Chapter 10 ETS and Dets Tables
+ * Chapter 11 Distributed Programming in Erlang (The Basics, epmd)
+ * Chapter 12 OTP Behaviors (intro to OTP behaviors, gen_server, gen_sup, applications, releases)
+
+
 * Take-home final exam. You will receive a specification to implement with Erlang. Your solutions will make perfect show-and-tell segments for later NashFP meetings.
 
 ##Show-and-Tell Challenges##
