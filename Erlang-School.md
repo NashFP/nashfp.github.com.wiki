@@ -19,6 +19,11 @@ Debugging Erlang
  * about_pattern_matching.erl
  * about_guard_clauses.erl
 
+**Links**
+* [Into to Erlang Talk](www.infoq.com/presentations/Erlang-for-C-Sharp-Developers): Bryan Hunter recorded at Codemash 2012
+* [Erlang Docs](http://www.erlang.org/erldoc)
+* [Learn You Some Erlang](learnyousomeerlang.com/): A free online Erlang book
+
 
 ## July 23, 2013 Meeting
 **Lab:**
