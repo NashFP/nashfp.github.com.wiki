@@ -56,7 +56,7 @@ To be decided
 
 **Month assignments:**
 * Read chapters 10, 11, 12 of Erlang Programming 
-
+* Take-home final exam. You will receive a specification to implement with Erlang. Your solutions will make perfect show-and-tell segments for later NashFP meetings.
 
 ##Show-and-Tell Challenges##
 * FizzBuzz
