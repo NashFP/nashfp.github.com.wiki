@@ -33,6 +33,10 @@ EUnit
 
 **Month assignments:**
 * Read chapters 4,5,6 of Erlang Programming
+ * Chapter 4 Concurrent Programming (Processes, Message Passing, Registered Processes, Benchmarking, Process Skeletons, Tail Recursion, Concurrency-Oriented Programming, ...)
+ * Chapter 5 Process Design Patterns (Client/Server, Finite State Machines, Event Managers and Handlers)
+ * Chapter 6 Process Error Handling (Process Links and Exit Signals, Robust Systems)
+Exercises
 * [Erlang Koans](https://github.com/patrickgombert/erlang-koans) complete the following:
  * about_processes.erl
  
