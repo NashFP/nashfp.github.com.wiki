@@ -34,8 +34,8 @@ Debugging Erlang
 * [NashFP Folks](https://twitter.com/NashFP/nashfp-folks) on Twitter
 
 **Extra credit**
-* [Joe Armstrong on Software Engineering Radio](http://www.se-radio.net/2008/03/episode-89-joe-armstrong-on-erlang/)
-* [Into to Erlang Talk on InfoQ](http://www.infoq.com/presentations/Erlang-for-C-Sharp-Developers): Bryan Hunter recorded at Codemash 2012
+* Excellent [Joe Armstrong Interview](http://www.se-radio.net/2008/03/episode-89-joe-armstrong-on-erlang/) on Software Engineering Radio
+* [Bryan Hunter Into to Erlang Talk](http://www.infoq.com/presentations/Erlang-for-C-Sharp-Developers): recorded at Codemash 2012
 
 ## July 23, 2013 Meeting
 **Lab:**
