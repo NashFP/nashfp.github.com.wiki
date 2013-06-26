@@ -48,7 +48,7 @@ To be decided
 * Read chapters 7, 8, 9 of Erlang Programming
  * Chapter 7 Records and Macros
  * Chapter 8 Software Upgrade (hot-code-loading, the ".erlang" file)
-* Chapter 9 More Data Types and High-Level Constructs (Functional Programming for Real, funs, list comprehensions, binaries, serialization)
+ * Chapter 9 More Data Types and High-Level Constructs (Functional Programming for Real, funs, list comprehensions, binaries, serialization)
 
 * [Erlang Koans](https://github.com/patrickgombert/erlang-koans) complete the following:
  * about_dicts.erl
