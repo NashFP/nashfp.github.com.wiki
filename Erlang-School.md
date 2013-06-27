@@ -83,5 +83,6 @@ To be decided
 ##Show-and-Tell Challenges##
 * [FizzBuzz](https://github.com/NashFP/fizzbuzz)
 * Image file to color histogram
+* MP3 Jungle-gym
 * [LuhnyBin](https://github.com/NashFP/luhny-bin)
 * [Distributed Banking ATM](https://github.com/NashFP/erlang-servers)
