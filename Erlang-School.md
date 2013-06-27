@@ -81,7 +81,7 @@ To be decided
 * Take-home final exam. You will receive a specification to implement with Erlang. Your solutions will make perfect show-and-tell segments for later NashFP meetings.
 
 ##Show-and-Tell Challenges##
-* FizzBuzz
+* [FizzBuzz](https://github.com/NashFP/fizzbuzz)
 * Image file to color histogram
 * [LuhnyBin](https://github.com/NashFP/luhny-bin)
 * [Distributed Banking ATM](https://github.com/NashFP/erlang-servers)
