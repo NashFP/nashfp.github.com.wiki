@@ -84,4 +84,4 @@ To be decided
 * FizzBuzz
 * Image file to color histogram
 * [LuhnyBin](https://github.com/NashFP/luhny-bin)
-* Distributed Banking ATM
+* [Distributed Banking ATM](https://github.com/NashFP/erlang-servers)
