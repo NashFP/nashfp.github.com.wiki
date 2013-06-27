@@ -83,5 +83,5 @@ To be decided
 ##Show-and-Tell Challenges##
 * FizzBuzz
 * Image file to color histogram
-* LuhnyBin
+* [LuhnyBin](https://github.com/NashFP/luhny-bin)
 * Distributed Banking ATM
