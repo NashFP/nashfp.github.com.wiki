@@ -35,7 +35,7 @@ Debugging Erlang
 
 **Extra credit**
 * Excellent [Joe Armstrong Interview](http://www.se-radio.net/2008/03/episode-89-joe-armstrong-on-erlang/) on Software Engineering Radio
-* [Bryan Hunter Into to Erlang Talk](http://www.infoq.com/presentations/Erlang-for-C-Sharp-Developers): recorded at Codemash 2012
+* Bryan Hunter's [Erlang: a jump-start for .NET developers](http://fireflylogic.com/erlang-a-jump-start-for-net-developers-presentation-video/): recorded at NDC Oslo 2013
 
 ## July 23, 2013 Meeting
 **Lab:**
