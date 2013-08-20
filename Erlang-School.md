@@ -52,7 +52,7 @@ Exercises
  
 ## August 27, 2013 Meeting
 **Lab:**
-To be decided
+Processes & Dev tool workflow
 
 **Month assignments:**
 * Read chapters 7, 8, 9 of Erlang Programming
