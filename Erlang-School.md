@@ -69,7 +69,8 @@ Processes & Dev tool workflow
  
 ## September 24, 2013 Meeting
 **Lab:**
-To be decided
+* Introducing [Études for Erlang](http://chimera.labs.oreilly.com/books/1234000000726/index.html)
+* [Screencast on Distributed Erlang](http://freshbrewedcode.com/bryanhunter/2012/03/27/intro-to-distributed-erlang-screencast/)
 
 **Month assignments:**
 * Read chapters 10, 11, 12 of Erlang Programming 
