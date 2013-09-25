@@ -72,14 +72,14 @@ Processes & Dev tool workflow
 * Introducing [Études for Erlang](http://chimera.labs.oreilly.com/books/1234000000726/index.html)
 * [Screencast on Distributed Erlang](http://freshbrewedcode.com/bryanhunter/2012/03/27/intro-to-distributed-erlang-screencast/)
 
-* [Take-home final exam](https://github.com/NashFP/erlang-school-final-exam). Follow the specification and implement it with Erlang (and then other languages if you like). Your solutions will make perfect show-and-tell segments for later NashFP meetings.
+**Final Exam:**
+* Here is the [Take-home final exam](https://github.com/NashFP/erlang-school-final-exam). Follow the specification and implement it with Erlang (and then other languages if you like). Your solutions will make perfect show-and-tell segments for later NashFP meetings.
 
 **Month assignments:**
 * Read chapters 10, 11, 12 of Erlang Programming 
  * Chapter 10 ETS and Dets Tables
  * Chapter 11 Distributed Programming in Erlang (The Basics, epmd)
  * Chapter 12 OTP Behaviors (intro to OTP behaviors, gen_server, gen_sup, applications, releases)
-
 
 ##Show-and-Tell Challenges##
 * [FizzBuzz](https://github.com/NashFP/fizzbuzz)
