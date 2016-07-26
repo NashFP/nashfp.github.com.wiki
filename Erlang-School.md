@@ -12,7 +12,7 @@
 Debugging Erlang
 
 **Month Assignments:**
-* Install Erlang ([Windows](http://www.erlang.org/download.html), [Ubuntu](https://gist.github.com/bryanhunter/10380945), [Mac](https://github.com/patrickgombert/erlang-koans#osx))
+* Install Erlang ([Windows](http://www.erlang.org/download.html), [Ubuntu](https://www.erlang-solutions.com/resources/download.html), [Mac](https://www.erlang-solutions.com/resources/download.html))
 * Read chapters 1,2,3 of Erlang Programming
  * Chapter 1 Introduction (why, history, characteristics, cases,...)
  * Chapter 2 Basic Erlang (data types, pattern matching, functions, modules)
