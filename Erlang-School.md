@@ -70,7 +70,7 @@ Processes & Dev tool workflow
 ## September 24, 2013 Meeting
 **Lab:**
 * Introducing [Études for Erlang](http://chimera.labs.oreilly.com/books/1234000000726/index.html)
-* [Screencast on Distributed Erlang](http://freshbrewedcode.com/bryanhunter/2012/03/27/intro-to-distributed-erlang-screencast/)
+* [Screencast on Distributed Erlang](https://vimeo.com/39257971)
 
 **Final Exam:**
 * Here is the [Take-home final exam](https://github.com/NashFP/erlang-school-final-exam). Follow the specification and implement it with Erlang (and then other languages if you like). Your solutions will make perfect show-and-tell segments for later NashFP meetings.
